@@ -31,7 +31,7 @@ Vai do nhóm tự chia theo hai phần của lab:
 
 Mỗi thành viên tự viết một mục bên dưới (chép mẫu, đổi tiêu đề thành họ tên không dấu và MSSV, ví dụ `## NguyenVanAn-20241234`).
 
-## NguyenTheTruong-2A202603393
+## Nguyễn Thế Trường-2A202603393
 
 ### Phần việc phụ trách
 
