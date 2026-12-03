@@ -1,0 +1,142 @@
+{
+ "model": "qwen2.5:3b",
+ "temperature": 0.8,
+ "tasks": 24,
+ "samples": 192,
+ "passed_verifier": 146,
+ "kept_after_dedup": 95,
+ "duplicates_dropped": 51,
+ "rejected_total": 97,
+ "reject_reasons": {
+  "duplicate_of_kept": 51,
+  "wrong_answer": 22,
+  "raised": 23,
+  "syntax_error": 1
+ },
+ "tasks_all_pass": 14,
+ "tasks_all_fail": 3,
+ "tasks_mixed": 7,
+ "per_task": {
+  "rev_words": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "is_palin": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "second_largest": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "run_length": {
+   "n": 8,
+   "passed": 3,
+   "pass_rate": 0.375
+  },
+  "fizz": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "flatten": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "balanced": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "two_sum": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "roman": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "anagram_groups": {
+   "n": 8,
+   "passed": 3,
+   "pass_rate": 0.375
+  },
+  "merge_intervals": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "longest_common_prefix": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "count_vowels": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "pascal_row": {
+   "n": 8,
+   "passed": 7,
+   "pass_rate": 0.875
+  },
+  "rotate": {
+   "n": 8,
+   "passed": 0,
+   "pass_rate": 0.0
+  },
+  "word_freq_top": {
+   "n": 8,
+   "passed": 5,
+   "pass_rate": 0.625
+  },
+  "to_binary": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "valid_ipv4": {
+   "n": 8,
+   "passed": 0,
+   "pass_rate": 0.0
+  },
+  "max_subarray": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "caesar": {
+   "n": 8,
+   "passed": 4,
+   "pass_rate": 0.5
+  },
+  "spiral": {
+   "n": 8,
+   "passed": 6,
+   "pass_rate": 0.75
+  },
+  "lis_len": {
+   "n": 8,
+   "passed": 0,
+   "pass_rate": 0.0
+  },
+  "edit_distance": {
+   "n": 8,
+   "passed": 8,
+   "pass_rate": 1.0
+  },
+  "coin_ways": {
+   "n": 8,
+   "passed": 6,
+   "pass_rate": 0.75
+  }
+ },
+ "naive_vs_hardened_disagreements_on_model_samples": 0
+}
