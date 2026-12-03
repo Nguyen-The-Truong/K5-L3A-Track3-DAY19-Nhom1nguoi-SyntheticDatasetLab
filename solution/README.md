@@ -3,6 +3,7 @@
 Nhóm 1 người. Model: `qwen2.5:3b` chạy local bằng Ollama (miễn phí, không gửi dữ liệu ra ngoài), temperature 0.8.
 
 ## Làm gì
+- Có dùng AI coding assistant (Claude Code) để viết code, dataset và README; số liệu do script đếm từ dữ liệu thật.
 - **Task** (`tasks.py`): 24 bài viết hàm Python nhỏ (đảo từ, palindrome, roman, merge intervals, edit distance, LIS, coin change...). Mỗi bài có mô tả, 1 ví dụ hiển thị trong prompt và 3–7 test ẩn (`tasks.py`).
 - **Environment**: model nhận prompt, trả về 1 code block. Code được chạy trong subprocess riêng.
 - **Sinh dữ liệu** (`gen.py`): mỗi task lấy k=8 lượt, seed khác nhau → 24×8 = **192 lượt** (`solution/results/raw.jsonl`).
