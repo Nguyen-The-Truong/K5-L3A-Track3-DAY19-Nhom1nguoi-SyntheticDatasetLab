@@ -23,7 +23,7 @@ Vai do nhóm tự chia theo hai phần của lab:
 
 | STT | Họ và tên | MSSV | Vai |
 | --: | --------- | ---- | --- |
-|   1 | NGUYỄN THẾ TRƯỜNG | 2A202603393 | Environment, verifier, dataset và README (làm một mình) |
+|   1 | Nguyễn Thế Trường | 2A202603393 | Environment, verifier, dataset và README (làm một mình) |
 |   2 |           |      |     |
 |   3 |           |      |     |
 
