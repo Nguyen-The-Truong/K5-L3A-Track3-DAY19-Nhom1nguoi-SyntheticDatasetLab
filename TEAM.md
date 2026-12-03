@@ -6,7 +6,7 @@ Hai phần: **environment** (task + verifier) và **dataset** (sinh → chấm �
 
 ## Thông tin nhóm
 
-- Tên nhóm (`TenNhom`, không dấu, không khoảng trắng):
+- Tên nhóm (`TenNhom`, không dấu, không khoảng trắng): Nhom1nguoi
 - Lớp: `L3A`
 - Nơi nộp (repo, notebook hoặc thư mục; hình thức tự do, miễn người khác mở ra và hiểu được): https://github.com/Nguyen-The-Truong/K5-L3A-Track3-DAY19-Nhom1nguoi-SyntheticDatasetLab (code và README trong `solution/`, dataset trong `dataset/`)
 - Task nhóm chọn: viết hàm Python từ mô tả (24 bài nhỏ); verifier chạy test ẩn trong subprocess, model `qwen2.5:3b` chạy local
