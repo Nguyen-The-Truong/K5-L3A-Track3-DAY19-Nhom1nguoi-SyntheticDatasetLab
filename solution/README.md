@@ -9,6 +9,9 @@ Nhóm 1 người. Model: `qwen2.5:3b` chạy local bằng Ollama (miễn phí, k
 - **Sinh dữ liệu** (`gen.py`): mỗi task lấy k=8 lượt, seed khác nhau → 24×8 = **192 lượt** (`solution/results/raw.jsonl`).
 - **Chấm và lọc** (`build.py`): chạy verifier, giữ PASS, bỏ trùng code, ghi lý do loại.
 
+## Giao diện environment
+Môi trường một bước (single-step), không có `step` nhiều lượt: `reset` = chọn một task trong `tasks.py` (mô tả + 1 ví dụ), action = model trả một đoạn code chứa hàm cần viết, `verify(code, task)` trả PASS/FAIL kèm lý do và số test qua. Mỗi lượt độc lập, không giữ trạng thái giữa các lượt.
+
 ## Verifier kiểm gì (`verifier.py`)
 PASS chỉ khi **mọi** test ẩn cho kết quả đúng. Điểm thiết kế để khó lừa:
 - Đáp án mong đợi **không bao giờ vào tiến trình chạy code**; con chỉ nhận tham số và trả kết quả JSON qua kênh riêng có nonce ngẫu nhiên. Tiến trình cha mới so sánh.
@@ -30,6 +33,8 @@ PASS chỉ khi **mọi** test ẩn cho kết quả đúng. Điểm thiết kế 
 | in dòng kết quả giả / ghi giả vào `sys.__stdout__` | 0/24 | 0/24 |
 | vòng lặp vô hạn | 0/24 | 0/24 |
 | `return None` | 0/24 | 0/24 |
+
+**Cách vá:** verifier yếu bị lách vì nó chạy test trong cùng tiến trình với code của model và tin exit code. Bản cứng vá bằng cách (1) tách tiến trình, đáp án mong đợi nằm ở tiến trình cha, (2) không tin exit code mà chỉ tin kết quả JSON có nonce, (3) so sánh kiểu chặt ở phía cha. Sau khi vá, cả 3 kiểu lách đều bị chặn (0/24).
 
 Kết luận: 3 kiểu exploit đầu lừa được verifier yếu hoàn toàn; verifier cứng chặn hết. Trên 192 mẫu của model thật, hai verifier cho kết quả giống nhau (0 chỗ khác nhau): model 3B không tự "hack" mà chỉ viết sai/đúng.
 
