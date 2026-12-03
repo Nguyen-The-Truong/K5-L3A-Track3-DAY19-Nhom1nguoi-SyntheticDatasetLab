@@ -23,7 +23,7 @@ Vai do nhóm tự chia theo hai phần của lab:
 
 | STT | Họ và tên | MSSV | Vai |
 | --: | --------- | ---- | --- |
-|   1 | <điền họ tên> | <điền MSSV> | Environment, verifier, dataset và README (làm một mình) |
+|   1 | Nguyễn Thế Trường | 2A202603393 | Environment, verifier, dataset và README (làm một mình) |
 |   2 |           |      |     |
 |   3 |           |      |     |
 
@@ -31,7 +31,7 @@ Vai do nhóm tự chia theo hai phần của lab:
 
 Mỗi thành viên tự viết một mục bên dưới (chép mẫu, đổi tiêu đề thành họ tên không dấu và MSSV, ví dụ `## NguyenVanAn-20241234`).
 
-## <HoVaTen-MSSV: đổi tiêu đề này thành họ tên không dấu và MSSV>
+## NguyenTheTruong-2A202603393
 
 ### Phần việc phụ trách
 
